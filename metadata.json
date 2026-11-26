@@ -1,0 +1,6 @@
+{
+  "name": "Chronos",
+  "description": "An interactive 3D time-travel museum experience exploring six eras of Earth and human history through living WebGL environments and inspectable artifacts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
